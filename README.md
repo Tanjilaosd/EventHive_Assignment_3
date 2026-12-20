@@ -151,9 +151,9 @@ Video submission link: [assignment 3 — Viva Video (Google Drive)](https://driv
 
 ## Files
 
-- `schema.sql` — PostgreSQL DDL for the three tables, constraints, `updated_at` triggers and documentation comments.
+- `README.md` — project overview, database design, table relationships, query explanations, and links to the ERD and viva video.
 - `queries.sql` — the four PostgreSQL reports: booking history, events with no booking history, available tech events, and ticket sales and revenue.
-- ERD diagram — [draw.io source](https://drive.google.com/file/d/1qkW0XbxSAe14fp5ic7lptWZ7K6cwSg5t/view?usp=sharing) published on Google Drive.
+- ERD diagram — [EventHive ERD (draw.io, Google Drive)](https://drive.google.com/file/d/1qkW0XbxSAe14fp5ic7lptWZ7K6cwSg5t/view?usp=sharing). The diagram is hosted on Google Drive and is not stored in the repository.
 
 ## Conclusion
 
